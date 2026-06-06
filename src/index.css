@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Hind Siliguri', sans-serif;
+  --font-display: 'Hind Siliguri', 'Inter', sans-serif;
+  
+  --color-bg-primary: #0B1020;
+  --color-bg-secondary: #111833;
+  --color-bg-card: #151C36;
+  --color-bg-surface: #1B2444;
+  --color-accent-primary: #7C3AED;
+  --color-accent-secondary: #4F46E5;
+  --color-highlight-gold: #D4A017;
+  --color-success-green: #0F6B50;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+
+  --animate-float-slow: float-slow 12s ease-in-out infinite;
+  --animate-float-medium: float-medium 8s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 3s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.5s linear infinite;
+
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(1deg); }
+  }
+  @keyframes float-medium {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(-1deg); }
+  }
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.25; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.05); }
+  }
+  @keyframes shimmer {
+    100% { transform: translateX(100%); }
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+  /* Subtle refined Islamic Geometric Pattern in CSS SVG */
+  .geometric-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z M30 10 L50 30 L30 50 L10 30 Z' fill='none' stroke='%237C3AED' stroke-width='0.4' stroke-opacity='0.05'/%3E%3Ccircle cx='30' cy='30' r='3' fill='none' stroke='%23D4A017' stroke-width='0.4' stroke-opacity='0.08'/%3E%3Cpath d='M0 0 L15 15 M45 15 L60 0 M60 60 L45 45 M15 45 L0 60' stroke='%234F46E5' stroke-width='0.4' stroke-opacity='0.04'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+  }
+
+  .premium-gradient {
+    background: linear-gradient(135deg, #7C3AED 0%, #4F46E5 100%);
+  }
+
+  .gold-gradient {
+    background: linear-gradient(135deg, #D4A017 0%, #B8860B 100%);
+  }
+
+  .dark-gradient {
+    background: linear-gradient(180deg, #0B1020 0%, #111833 100%);
+  }
+
+  .glassmorphism {
+    background-color: rgba(11, 16, 32, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .card-glow {
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.03), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .card-glow:hover {
+    box-shadow: 0 0 30px rgba(124, 58, 237, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+    border-color: rgba(124, 58, 237, 0.3);
+  }
+
+  .scrollbar-premium::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .scrollbar-premium::-webkit-scrollbar-track {
+    background: #0B1020;
+  }
+  
+  .scrollbar-premium::-webkit-scrollbar-thumb {
+    background: #1B2444;
+    border-radius: 3px;
+  }
+  
+  .scrollbar-premium::-webkit-scrollbar-thumb:hover {
+    background: #7C3AED;
+  }
+}
+
+/* Global resets for gorgeous rendering */
+body {
+  background-color: #0B1020;
+  color: #F8FAFC;
+  font-family: 'Inter', 'Hind Siliguri', sans-serif;
+  overflow-x: hidden;
+  letter-spacing: -0.011em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Hind Siliguri', 'Inter', sans-serif;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Chinguria N.I.H Secondary School",
+  "description": "The official premium portal of Chinguria Nurul Islam Howlader Secondary School. Experience outstanding academics, admissions, results, and modern facilities since 1979.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
